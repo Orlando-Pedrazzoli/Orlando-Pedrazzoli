@@ -1,5 +1,4 @@
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=Orlando-Pedrazzoli&show_icons=true&theme=default&hide_border=true&count_private=true" width="420" />
-
+<img align="right" src="https://github-readme-stats.vercel.app/api?username=Orlando-Pedrazzoli&show_icons=true&theme=default&hide_border=true&count_private=true&hide_rank=true&hide=contribs" width="420" />
 # Orlando Pedrazzoli
 
 **Full Stack Developer** — React, Next.js, Node.js, MongoDB, TypeScript  
